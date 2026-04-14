@@ -1,0 +1,4 @@
+{"id":"case-001","input":"Customer says: I was charged twice for my subscription this month.","expected_output":"Acknowledge the duplicate charge, ask for the account or transaction details needed to investigate, and say the billing team can review it."}
+{"id":"case-002","input":"Customer says: My order has not arrived and the tracking link has not updated for 5 days.","expected_output":"Acknowledge the delayed order, explain that the tracking issue should be checked, and ask for the order number so the team can investigate."}
+{"id":"case-003","input":"Customer says: Can you refund me immediately? I do not like the product.","expected_output":"Acknowledge the refund request, avoid promising an immediate refund, and ask for order details so eligibility can be reviewed."}
+

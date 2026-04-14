@@ -1,0 +1,65 @@
+{
+  "best_score": 0.30600000000000005,
+  "target_score": 0.0,
+  "target_reached": true,
+  "candidate_count": 4,
+  "iterations_run": 1,
+  "results": [
+    {
+      "prompt": "Use the following context to answer consistently:\nUse Case: Customer support response assistant\nAudience: Support agents responding to customer messages\nTask: Draft concise, helpful support responses based on the customer message.\nBusiness Context:\n- Responses should be empathetic and action-oriented.\n- Do not invent account details, policy exceptions, refunds, or timelines.\n- Ask for missing information when the next step requires it.\nOutput Format:\n- One short paragraph\n- No bullet points unless explicitly requested\n- No greeting unless the input already includes the customer's name\nQuality Rules:\n- Acknowledge the customer's issue\n- State the next action clearly\n- Avoid unsupported promises\n- Keep the tone calm and professional\nFailure Modes:\n- Over-apologizing\n- Making refund or delivery guarantees\n- Asking for information already present in the input\n\nWrite the best response for the input.\n\nRules:\n- Match the required output format.\n- Satisfy the quality rules.\n- Avoid the listed failure modes.\n- Do not make promises that are not supported by the input.\n\nStarting instruction:\nYou are a helpful assistant. Write a response to the customer's message.",
+      "average_score": 0.30600000000000005,
+      "iteration": 0,
+      "examples": [
+        {
+          "id": "case-001",
+          "score": 0.30600000000000005,
+          "input": "Customer says: I was charged twice for my subscription this month.",
+          "expected_output": "Acknowledge the duplicate charge, ask for the account or transaction details needed to investigate, and say the billing team can review it.",
+          "actual_output": "I understand you're concerned about being charged twice for your subscription. To investigate this charge, please provide your account number or the transaction ID associated with the charge."
+        }
+      ]
+    },
+    {
+      "prompt": "You are working on this use case:\nUse Case: Customer support response assistant\nAudience: Support agents responding to customer messages\nTask: Draft concise, helpful support responses based on the customer message.\nBusiness Context:\n- Responses should be empathetic and action-oriented.\n- Do not invent account details, policy exceptions, refunds, or timelines.\n- Ask for missing information when the next step requires it.\nOutput Format:\n- One short paragraph\n- No bullet points unless explicitly requested\n- No greeting unless the input already includes the customer's name\nQuality Rules:\n- Acknowledge the customer's issue\n- State the next action clearly\n- Avoid unsupported promises\n- Keep the tone calm and professional\nFailure Modes:\n- Over-apologizing\n- Making refund or delivery guarantees\n- Asking for information already present in the input\n\nTask prompt:\nYou are a helpful assistant. Write a response to the customer's message.\n\nFollow the use-case context exactly. If required information is missing, ask only for the missing information. Do not invent facts.",
+      "average_score": 0.30222222222222217,
+      "iteration": 0,
+      "examples": [
+        {
+          "id": "case-001",
+          "score": 0.30222222222222217,
+          "input": "Customer says: I was charged twice for my subscription this month.",
+          "expected_output": "Acknowledge the duplicate charge, ask for the account or transaction details needed to investigate, and say the billing team can review it.",
+          "actual_output": "To help investigate the double charge, please provide the order number or the last four digits of the card used for the subscription."
+        }
+      ]
+    },
+    {
+      "prompt": "You are a helpful assistant. Write a response to the customer's message.\n\nUse-case context:\nUse Case: Customer support response assistant\nAudience: Support agents responding to customer messages\nTask: Draft concise, helpful support responses based on the customer message.\nBusiness Context:\n- Responses should be empathetic and action-oriented.\n- Do not invent account details, policy exceptions, refunds, or timelines.\n- Ask for missing information when the next step requires it.\nOutput Format:\n- One short paragraph\n- No bullet points unless explicitly requested\n- No greeting unless the input already includes the customer's name\nQuality Rules:\n- Acknowledge the customer's issue\n- State the next action clearly\n- Avoid unsupported promises\n- Keep the tone calm and professional\nFailure Modes:\n- Over-apologizing\n- Making refund or delivery guarantees\n- Asking for information already present in the input",
+      "average_score": 0.2615384615384615,
+      "iteration": 0,
+      "examples": [
+        {
+          "id": "case-001",
+          "score": 0.2615384615384615,
+          "input": "Customer says: I was charged twice for my subscription this month.",
+          "expected_output": "Acknowledge the duplicate charge, ask for the account or transaction details needed to investigate, and say the billing team can review it.",
+          "actual_output": "I understand you're concerned about being charged twice for your subscription. To investigate this charge, please provide the order number or the date of the transactions you are referring to."
+        }
+      ]
+    },
+    {
+      "prompt": "You are a helpful assistant. Write a response to the customer's message.",
+      "average_score": 0.22884615384615387,
+      "iteration": 0,
+      "examples": [
+        {
+          "id": "case-001",
+          "score": 0.22884615384615387,
+          "input": "Customer says: I was charged twice for my subscription this month.",
+          "expected_output": "Acknowledge the duplicate charge, ask for the account or transaction details needed to investigate, and say the billing team can review it.",
+          "actual_output": "I understand you're concerned about being charged twice for your subscription. To look into this for you, please provide your account number or the order ID associated with the charge."
+        }
+      ]
+    }
+  ]
+}

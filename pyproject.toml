@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-optimizer"
+version = "0.1.0"
+description = "Optimize prompts against a golden dataset with separate use-case context."
+requires-python = ">=3.10"
+
+[project.scripts]
+prompt-optimizer = "prompt_optimizer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
